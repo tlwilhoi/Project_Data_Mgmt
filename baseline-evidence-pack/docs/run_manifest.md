@@ -1,0 +1,12 @@
+- System start time: [YYYY-MM-DD HH:MM TZ]
+- System stop time: [YYYY-MM-DD HH:MM TZ]
+- Snowflake warehouse: [WAREHOUSE_NAME]
+- Snowflake role: [ROLE_NAME]
+- Snowflake database: [DATABASE_NAME]
+- Snowflake schema: [SCHEMA_NAME]
+- Files processed (orders/): [COUNT]
+- Files processed (pos/): [COUNT]
+- Files processed (returns/): [COUNT]
+- Files processed (settlement/): [COUNT]
+- Correction handling: include `is_correction = true` rows in settlements; show original vs correction rows and net effect in `sql/04_corrections_check.sql`
+- Idempotency approach: run `sql/03_aggregates_for_idempotency.sql` twice and compare identical row counts, lineage counts, and aggregate totals
